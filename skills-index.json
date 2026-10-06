@@ -8384,7 +8384,7 @@
       "name": "social-listening",
       "category": "capabilities",
       "domain": "social",
-      "description": "Monitor brand mentions, competitor activity, and industry conversations across social media and the web",
+      "description": "Monitor brand mentions and industry conversations on the open web and X (news, forums, blogs, tweets) through raw provider calls. For a TikTok, Instagram, YouTube, LinkedIn and Reddit report with brand and competitor perception, use social-listening-brief instead.",
       "tags": "social",
       "path": "skills/social/capabilities/social-listening",
       "files": [
@@ -8416,8 +8416,8 @@
       "name": "social-listening-brief",
       "category": "composites",
       "domain": "social",
-      "description": "Produce a decision-ready brief of current brand, product, category, and competitor conversations across social platforms, including sentiment drivers, questions, risks, and growth opportunities.",
-      "tags": "social, research, monitoring",
+      "description": "Generate a GooseWorks Social Listening Report for a brand. One backend job reads what people post about the brand, its competitors and its niche on TikTok, Instagram, YouTube, LinkedIn and Reddit, pulls comments and transcripts for the top posts, and returns a hosted report with brand perception, competitor perception, niche trends, top voices and next actions.",
+      "tags": "social, research, monitoring, competitive-intel",
       "path": "skills/social/composites/social-listening-brief",
       "files": [
         "skills/social/composites/social-listening-brief/SKILL.md",
@@ -8430,13 +8430,14 @@
         "tags": [
           "social",
           "research",
-          "monitoring"
+          "monitoring",
+          "competitive-intel"
         ],
         "collections": [
           "brand-growth"
         ],
         "collection_stage": "research",
-        "source": "scrapecreators",
+        "source": "gooseworks",
         "installation": {
           "base_command": "npx goose-skills install social-listening-brief",
           "supports": [
@@ -8445,10 +8446,7 @@
             "codex"
           ]
         },
-        "requires_skills": [
-          "scrapecreators-api",
-          "comment-mining"
-        ]
+        "requires_skills": []
       }
     },
     {
@@ -10596,7 +10594,7 @@
         {
           "slug": "social-listening-brief",
           "name": "social-listening-brief",
-          "description": "Produce a decision-ready brief of current brand, product, category, and competitor conversations across social platforms, including sentiment drivers, questions, risks, and growth opportunities.",
+          "description": "Generate a GooseWorks Social Listening Report for a brand. One backend job reads what people post about the brand, its competitors and its niche on TikTok, Instagram, YouTube, LinkedIn and Reddit, pulls comments and transcripts for the top posts, and returns a hosted report with brand perception, competitor perception, niche trends, top voices and next actions.",
           "stage": "research",
           "path": "skills/social/composites/social-listening-brief"
         },

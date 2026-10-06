@@ -1,6 +1,6 @@
 ---
 name: social-listening
-description: Monitor brand mentions, competitor activity, and industry conversations across social media and the web
+description: Monitor brand mentions and industry conversations on the open web and X (news, forums, blogs, tweets) through raw provider calls. For a TikTok, Instagram, YouTube, LinkedIn and Reddit report with brand and competitor perception, use social-listening-brief instead.
 source: orthogonal
 ---
 

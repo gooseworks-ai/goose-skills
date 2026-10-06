@@ -7,8 +7,8 @@
     "raw_url": "https://raw.githubusercontent.com/gooseworks-ai/gooseworks/main/skills/routes.json"
   },
   "route_table_version": 1,
-  "captured": "2026-08-31",
-  "$comment_entry_skills": "Vendored by the CLI and installed to ~/.agents/skills/ — they are NOT members of this collection, they are the entry points into it.",
+  "captured": "2026-10-06",
+  "$comment_entry_skills": "Vendored by the CLI and installed to ~/.agents/skills/ \u2014 they are NOT members of this collection, they are the entry points into it.",
   "entry_skills": [
     "goose-ads",
     "goose-product-photos",
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "job": "Social listening and product demand",
+      "job": "Social listening report: how people see my brand and competitors, what is trending in my niche, what Reddit, TikTok, Instagram, YouTube or LinkedIn are saying; product demand",
       "skills": [
         "social-listening-brief",
         "product-demand-research"
