@@ -1,6 +1,6 @@
 {
   "version": "1.4.0",
-  "generated": "2026-10-26",
+  "generated": "2026-12-22",
   "retired_skills": [
     {
       "slug": "battlecard-generator",
@@ -2462,6 +2462,40 @@
           "spend-gate",
           "write-report"
         ]
+      }
+    },
+    {
+      "slug": "firecrawl-alexandria-lead-research",
+      "name": "firecrawl-alexandria-lead-research",
+      "category": "playbooks",
+      "domain": "marketing-agent",
+      "description": "Build prioritized B2B prospect lists and account briefs by pairing firecrawl-alexandria, Lead Gen, and Lead Research workflows to find deliverable work emails, company firmographics, and live web signals through Firecrawl Alexandria people and company data providers alongside Firecrawl /search and Firecrawl /scrape.",
+      "tags": "lead-generation, research, sales",
+      "path": "skills/marketing/firecrawl-alexandria-lead-research",
+      "version": "1.0.0",
+      "files": [
+        "skills/marketing/firecrawl-alexandria-lead-research/SKILL.md",
+        "skills/marketing/firecrawl-alexandria-lead-research/skill.meta.json"
+      ],
+      "metadata": {
+        "slug": "firecrawl-alexandria-lead-research",
+        "category": "playbooks",
+        "tier": "playbook",
+        "version": "1.0.0",
+        "domain": "marketing-agent",
+        "tags": [
+          "lead-generation",
+          "research",
+          "sales"
+        ],
+        "requires_skills": [],
+        "features": [
+          "Search-first B2B contact and company discovery through Firecrawl Alexandria data providers",
+          "Cost-ordered work email waterfall across Apollo, Prospeo, Findymail, and FullEnrich",
+          "Live web signal checks via Firecrawl /search and Firecrawl /scrape for outreach hooks"
+        ],
+        "example_prompt": "Build a prioritized prospect list of VP Engineering leaders at Series B developer tools companies with firmographics, work emails, and live web signals using Firecrawl Alexandria.",
+        "author": "Juan Pablo Hernandez"
       }
     },
     {

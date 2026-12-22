@@ -1,0 +1,20 @@
+{
+  "slug": "firecrawl-alexandria-lead-research",
+  "category": "playbooks",
+  "tier": "playbook",
+  "version": "1.0.0",
+  "domain": "marketing-agent",
+  "tags": [
+    "lead-generation",
+    "research",
+    "sales"
+  ],
+  "requires_skills": [],
+  "features": [
+    "Search-first B2B contact and company discovery through Firecrawl Alexandria data providers",
+    "Cost-ordered work email waterfall across Apollo, Prospeo, Findymail, and FullEnrich",
+    "Live web signal checks via Firecrawl /search and Firecrawl /scrape for outreach hooks"
+  ],
+  "example_prompt": "Build a prioritized prospect list of VP Engineering leaders at Series B developer tools companies with firmographics, work emails, and live web signals using Firecrawl Alexandria.",
+  "author": "Juan Pablo Hernandez"
+}
