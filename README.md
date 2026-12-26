@@ -105,6 +105,8 @@ The **Brand Growth** collection is the 14 marketing playbooks, grouped by stage.
 
 Video ads and product photos go through the `goose-video` and `goose-product-photos` GooseWorks skills, which use the video skills in `skills/video/`.
 
+> **Try it live:** Preview the `competitor-intel` workflow directly at [try.gooseworks.ai/competitor-intel](https://try.gooseworks.ai/competitor-intel) before installing locally.
+
 [Browse the Brand Growth collection](https://skills.gooseworks.ai/?collection=brand-growth#library)
 
 After installation, start with:
