@@ -45,9 +45,11 @@ Offers come only from the standing first-order offer or a ladder the marketer ap
 contribution per order = AOV − product cost − fulfilment and shipping − payment fees
 discount cost per order = AOV × discount %
 share of contribution used = discount cost ÷ contribution
-break-even lift = (orders that would happen anyway × discount cost) ÷ (contribution − discount cost)
+break-even lift = discount cost ÷ (contribution − discount cost)
+extra orders to break even = orders that would happen anyway × break-even lift, rounded up
 ```
-Worked example: AOV $58; product cost 22% = $12.76; fulfilment $9; fees 3% = $1.74 → contribution **$34.50**. 15% off = $8.70 = **25% of contribution**; 10% off = $5.80 (17%). If 100 orders happen anyway, 15% to all of them costs $870; each extra order nets $25.80 → needs **+34 orders (34% lift)** to break even; 10% needs **+20**.
+Keep payment fees at the full-price amount throughout, so the same offer always gives the same answer. The real fee on a discounted order is slightly lower, so this errs on the safe side.
+Worked example: AOV $58; product cost 22% = $12.76; fulfilment $9; fees 3% = $1.74 → contribution **$34.50**. 15% off = $8.70 = **25% of contribution**; 10% off = $5.80 (17%). If 100 orders happen anyway, 15% to all of them costs $870; each extra order nets $25.80 → needs **+34 orders (34% lift)** to break even; 10% needs **+21**.
 Say it plainly: "This 15% costs $8.70 an order, a quarter of what we make on it. It pays only if it lifts orders by more than a third. I recommend the standing 10%."
 Subscriptions and apps: value per subscriber = price × (1 − store or payment fee: App Store/Play 15–30%) × expected months retained; a trial extension or first-month discount costs its value on every subscriber who would have paid anyway. App-store subscriptions use the store's own offer codes and win-back offers.
 Unknown margin: show the cost per order in money, say margin is unknown, and do not call any discount "affordable". A shared or stackable code is flagged "leakage risk: the cost spreads to people who would have bought anyway".

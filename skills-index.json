@@ -1,6 +1,6 @@
 {
   "version": "1.4.0",
-  "generated": "2026-10-26",
+  "generated": "2026-12-28",
   "retired_skills": [
     {
       "slug": "battlecard-generator",
@@ -1537,10 +1537,10 @@
       "name": "animate-image",
       "category": "composites",
       "domain": "ads",
-      "description": "Animate an existing product image or static ad into a short branded video using the GooseWorks Animate Images workflow, with source-image continuity and optional end-frame control.",
+      "description": "Animate an existing product image or static ad into a short branded video using the GooseWorks Animate Images workflow, with source-image continuity and optional end-frame control. Use when the user has an approved static ad or product image and wants it to move.",
       "tags": "ads, design, content",
       "path": "skills/video/animate-image",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "files": [
         "skills/video/animate-image/SKILL.md",
         "skills/video/animate-image/skill.meta.json"
@@ -1548,7 +1548,7 @@
       "metadata": {
         "slug": "animate-image",
         "category": "composites",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "domain": "ads",
         "tags": [
           "ads",
@@ -2203,7 +2203,7 @@
       "description": "Lifecycle email, SMS and push: audits the list and deliverability, then writes the flows this kind of business needs first, loadable as-is in your own tool, plus segments, cadence and this week's broadcasts. Never sends anything. Use when: set up my welcome and abandoned-cart emails; trial onboarding or waitlist launch emails; win back lapsed customers; plan this week's emails and texts; push notifications for my app; why are my emails going to spam; plan our Black Friday email and SMS sends; a send went wrong. Not for cold outreach to prospects — use write-outreach; not the editorial newsletter issue — use make-content; not the whole cross-channel Black Friday plan — use plan-campaign.",
       "tags": "content, outreach",
       "path": "skills/marketing/email-lifecycle",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "files": [
         "skills/marketing/email-lifecycle/SKILL.md",
         "skills/marketing/email-lifecycle/references/benchmarks.md",
@@ -2223,7 +2223,7 @@
         "slug": "email-lifecycle",
         "category": "playbooks",
         "tier": "playbook",
-        "version": "0.1.1",
+        "version": "0.1.2",
         "tags": [
           "content",
           "outreach"
